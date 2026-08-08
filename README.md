@@ -97,3 +97,4 @@ The console can be vibe-coded or AI-assisted. It does not need to be visually co
 ## Correctness Notes
 
 The pack is designed to expose the classic orchestrator failure modes: engines that re-run completed side effects after a crash, side effects sent without idempotency keys, approval gates enforced only in the prompt, AI output trusted without schema validation, and loops with no cap — plus, for compiler builders, compilers that invent node types. The ledger, the injection payloads, the runaway workflow, and the trap eval cases exist so you can prove your implementation does not have them.
+
